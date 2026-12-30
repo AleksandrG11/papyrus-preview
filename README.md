@@ -1,5 +1,7 @@
 # A first look at papyrus surfaces while the model is still working
 
+[Explore all 40 fragments](https://aleksandrg11.github.io/papyrus-preview/) · [Download the measurements](https://zenodo.org/records/25803330)
+
 **Aleksandr Gaifi · Vesuvius Challenge · December 2026**
 
 An annotator can check the region roughly 50 seconds earlier in these runs. Only the completed mask should go into the next step. This is surface segmentation, with no claim of reading ink.
